@@ -1,0 +1,15 @@
+node_modules
+cache
+artifacts
+coverage
+coverage.json
+typechain
+typechain-types
+
+# dotenv
+.env
+.DS_Store
+.claude/
+
+# hardhat
+hardhat-deployments
